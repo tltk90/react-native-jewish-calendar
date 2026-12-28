@@ -100,7 +100,8 @@ export function daysInYear(year){
     let rosh = dayOfRoshHashana(year - YEARBETWEENGEROGIANTOJEWISH);
     let nextYear = dayOfRoshHashana(year - YEARBETWEENGEROGIANTOJEWISH + 1);
 
-    return (nextYear.getTime() - rosh.getTime()) / MILISECONDINDAY;
+    // a daylight saving change between the two makes the difference an hour off a whole number of days
+    return Math.round((nextYear.getTime() - rosh.getTime()) / MILISECONDINDAY);
 }
 
 
