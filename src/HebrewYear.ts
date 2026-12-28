@@ -49,7 +49,7 @@ export default class HebrewYear {
 
     private createYear(date) {
         this.rosh = findRoshHashana(fixedDate(new Date(date)));
-        this.nextRoshHashanaDay = findRoshHashanaForNextYear(date);
+        this.nextRoshHashanaDay = findRoshHashanaForNextYear(this.rosh);
         this.hebYear = this.rosh.getFullYear() + YEARBETWEENGEROGIANTOJEWISH;
         this.daysInYear = daysInYear(this.hebYear);
         this.leap = this.daysInYear > 380;

@@ -1,6 +1,6 @@
 {
   "name": "react-native-jewish-calendar",
-  "version": "2.1.3",
+  "version": "2.2.1",
   "description": "jewish calendar for react native apps",
   "main": "dist/index.js",
   "scripts": {
